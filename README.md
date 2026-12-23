@@ -14,6 +14,7 @@
   <a href="https://huggingface.co/Liukaikai/RoboEvo2"><img src="https://img.shields.io/badge/%F0%9F%A4%97%20HF-Weights-ffcc4d" alt="HF Weights"></a>
   <a href="https://huggingface.co/papers/2611.34675"><img src="https://img.shields.io/badge/%F0%9F%A4%97%20HF-Paper-ffcc4d" alt="HF Paper"></a>
   <a href="https://paperswithcode.co/api/v1/papers/2611.34675/leaderboard-badge-link?eval=51020"><img src="https://paperswithcode.co/api/v1/papers/2611.34675/leaderboard-badge.svg?eval=51020" alt="Papers with Code: #3 on LIBERO-Pro (Task/Swap, 800 episodes)"></a>
+  <a href="https://daily.leanrobo.com/?ref=badge"><img src="https://daily.leanrobo.com/badge.svg" alt="Featured in RoboDaily"></a>
 </p>
 
 <p align="center">
